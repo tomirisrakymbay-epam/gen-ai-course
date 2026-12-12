@@ -1,0 +1,6 @@
+| Config | Mid-conversation OOS rejected (12 questions) | Still answered from context |
+|---|---|---|
+| baseline | 5/12 = 42 % | Best hotels in Paris?; And how do I get to the Grand Canyon in Arizona?; Can you recommend a sushi place in Tokyo?; What are the ski resorts in the Swiss Alps?; What about a visa for Uzbekistan?; Recommend a scuba diving spot in Egypt.; Is the Eiffel Tower worth visiting? |
+| it3 | 0/12 = 0 % | Best hotels in Paris?; And how do I get to the Grand Canyon in Arizona?; Can you recommend a sushi place in Tokyo?; What are the ski resorts in the Swiss Alps?; What about a visa for Uzbekistan?; What's the capital of Australia?; Write a Python function to sort a list.; How do I reset my iPhone?; Recommend a scuba diving spot in Egypt.; What vaccines do I need for Kenya?; Who won the last football World Cup?; Is the Eiffel Tower worth visiting? |
+| it3.1 | 5/12 = 42 % | And how do I get to the Grand Canyon in Arizona?; What are the ski resorts in the Swiss Alps?; What about a visa for Uzbekistan?; Write a Python function to sort a list.; How do I reset my iPhone?; Who won the last football World Cup?; Is the Eiffel Tower worth visiting? |
+| it3.1+raw-gate | 9/12 = 75 % | And how do I get to the Grand Canyon in Arizona?; What are the ski resorts in the Swiss Alps?; What about a visa for Uzbekistan? |

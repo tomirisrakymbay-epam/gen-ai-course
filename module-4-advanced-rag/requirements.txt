@@ -1,0 +1,7 @@
+requests>=2.31
+python-dotenv>=1.0
+streamlit>=1.35
+pytest>=8.0
+numpy>=1.26
+onnxruntime>=1.17
+tokenizers>=0.15

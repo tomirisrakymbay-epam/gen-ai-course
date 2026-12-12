@@ -1,0 +1,52 @@
+{"id": "direct-01", "category": "direct", "history": [], "question": "How do I get to Charyn Canyon from Almaty?", "gold": [["03-charyn-canyon#getting-there"]]}
+{"id": "direct-03", "category": "direct", "history": [], "question": "What is the Valley of Castles in Charyn Canyon?", "gold": [["03-charyn-canyon#overview"]]}
+{"id": "direct-04", "category": "direct", "history": [], "question": "When is the best time to visit Charyn Canyon?", "gold": [["03-charyn-canyon#visiting-tips"]]}
+{"id": "direct-10", "category": "direct", "history": [], "question": "Is swimming allowed at Big Almaty Lake?", "gold": [["05-big-almaty-lake#visiting-tips"]]}
+{"id": "direct-11", "category": "direct", "history": [], "question": "How do I get to Big Almaty Lake? Can I drive my own car?", "gold": [["05-big-almaty-lake#getting-there"]]}
+{"id": "direct-12", "category": "direct", "history": [], "question": "How high is Big Almaty Lake?", "gold": [["05-big-almaty-lake#overview"]]}
+{"id": "direct-16", "category": "direct", "history": [], "question": "What are the top attractions in Astana?", "gold": [["02-astana#highlights"]]}
+{"id": "direct-17", "category": "direct", "history": [], "question": "When was Astana called Nur-Sultan?", "gold": [["02-astana#overview"]]}
+{"id": "direct-20", "category": "direct", "history": [], "question": "How do I get to Turkistan?", "gold": [["06-turkistan#getting-there"]]}
+{"id": "direct-23", "category": "direct", "history": [], "question": "Can I rent ski equipment at Shymbulak?", "gold": [["07-shymbulak-skiing#practical-tips"]]}
+{"id": "direct-34", "category": "direct", "history": [], "question": "What is beshbarmak?", "gold": [["11-kazakh-cuisine#signature-dishes"]]}
+{"id": "paraphrase-02", "category": "paraphrase", "history": [], "question": "Is there a red rock canyon I can visit on a day trip from the old capital?", "gold": [["03-charyn-canyon#overview", "03-charyn-canyon#getting-there"]]}
+{"id": "paraphrase-05", "category": "paraphrase", "history": [], "question": "Where can I try fermented camel milk?", "gold": [["11-kazakh-cuisine#drinks"]]}
+{"id": "paraphrase-06", "category": "paraphrase", "history": [], "question": "Which desert region has a valley full of giant stone balls?", "gold": [["08-mangystau#overview"]]}
+{"id": "paraphrase-08", "category": "paraphrase", "history": [], "question": "Where can I find a pine-forest lake resort in the north of the country?", "gold": [["09-burabay#overview"]]}
+{"id": "paraphrase-09", "category": "paraphrase", "history": [], "question": "Is it OK to tip waiters, and how much?", "gold": [["11-kazakh-cuisine#tips"]]}
+{"id": "paraphrase-16", "category": "paraphrase", "history": [], "question": "Is there a hot spring or spa area in the eastern mountains?", "gold": [["10-altai-katon-karagay#visiting-tips"]]}
+{"id": "paraphrase-21", "category": "paraphrase", "history": [], "question": "Where can I go ice skating at high altitude?", "gold": [["01-almaty#highlights"]]}
+{"id": "paraphrase-22", "category": "paraphrase", "history": [], "question": "Is there a turquoise reservoir in the mountains close to the city that I can visit?", "gold": [["05-big-almaty-lake#overview"]]}
+{"id": "paraphrase-28", "category": "paraphrase", "history": [], "question": "Which place is called the Switzerland of Kazakhstan?", "gold": [["09-burabay#overview"]]}
+{"id": "paraphrase-30", "category": "paraphrase", "history": [], "question": "Where can I sleep in a yurt camp under a dark sky?", "gold": [["08-mangystau#visiting-tips"]]}
+{"id": "paraphrase-31", "category": "paraphrase", "history": [], "question": "How do people usually reach nature sights without their own car?", "gold": [["12-getting-around-practical#transport"]]}
+{"id": "followup-04", "category": "follow_up", "history": ["What are the main sights in Astana?"], "question": "When is the best time to go?", "gold": [["02-astana#practical-tips"]]}
+{"id": "followup-06", "category": "follow_up", "history": ["What is there to see in Mangystau?"], "question": "What is the nearest city with an airport?", "gold": [["08-mangystau#getting-there"]]}
+{"id": "followup-08", "category": "follow_up", "history": ["I'd like to go hiking in Katon-Karagay."], "question": "Do I need a permit?", "gold": [["10-altai-katon-karagay#visiting-tips"]]}
+{"id": "followup-12", "category": "follow_up", "history": ["I want to visit Lake Kaindy."], "question": "How far is it from Almaty and where can I sleep?", "gold": [["04-kolsai-kaindy#getting-there"]]}
+{"id": "followup-13", "category": "follow_up", "history": ["Tell me about the Kolsai Lakes."], "question": "What about Big Almaty Lake?", "gold": [["05-big-almaty-lake#overview"]]}
+{"id": "followup-16", "category": "follow_up", "history": ["Can I swim in Big Almaty Lake?"], "question": "And in the Kolsai Lakes?", "gold": [["04-kolsai-kaindy#visiting-tips"]]}
+{"id": "followup-21", "category": "follow_up", "history": ["What is beshbarmak?"], "question": "What drinks go with it?", "gold": [["11-kazakh-cuisine#drinks"]]}
+{"id": "followup-26", "category": "follow_up", "history": ["Where can I go skiing near Almaty?"], "question": "How long does it take to get there from the city centre?", "gold": [["07-shymbulak-skiing#practical-tips"]]}
+{"id": "followup-27", "category": "follow_up", "history": ["Which place is called the Switzerland of Kazakhstan?"], "question": "How do I get there from Astana?", "gold": [["09-burabay#getting-there"]]}
+{"id": "followup-32", "category": "follow_up", "history": ["Tell me about Lake Kaindy."], "question": "Why are the trees in the water?", "gold": [["04-kolsai-kaindy#overview"]]}
+{"id": "followup-35", "category": "follow_up", "history": ["I want to see the Valley of Castles."], "question": "How long is the walk to the river?", "gold": [["03-charyn-canyon#visiting-tips"]]}
+{"id": "multi-03", "category": "multi_destination", "history": [], "question": "Plan 3 days in Almaty with day trips to Charyn Canyon and Big Almaty Lake.", "gold": [["01-almaty#highlights"], ["03-charyn-canyon#getting-there", "03-charyn-canyon#overview"], ["05-big-almaty-lake#getting-there", "05-big-almaty-lake#overview"]]}
+{"id": "multi-04", "category": "multi_destination", "history": [], "question": "Can I swim at Big Almaty Lake or the Kolsai Lakes?", "gold": [["05-big-almaty-lake#visiting-tips"], ["04-kolsai-kaindy#visiting-tips"]]}
+{"id": "multi-07", "category": "multi_destination", "history": [], "question": "How do I get from Astana to Burabay, and then fly to Almaty?", "gold": [["09-burabay#getting-there"], ["12-getting-around-practical#transport", "02-astana#practical-tips"]]}
+{"id": "multi-18", "category": "multi_destination", "history": [], "question": "Which is better for photography: Charyn Canyon or Big Almaty Lake?", "gold": [["03-charyn-canyon#overview", "03-charyn-canyon#visiting-tips"], ["05-big-almaty-lake#overview", "05-big-almaty-lake#visiting-tips"]]}
+{"id": "multi-19", "category": "multi_destination", "history": [], "question": "I'm visiting Almaty in winter - can I ski at Shymbulak and what else is there?", "gold": [["07-shymbulak-skiing#season-and-conditions", "07-shymbulak-skiing#overview"], ["01-almaty#highlights"]]}
+{"id": "multi-22", "category": "multi_destination", "history": [], "question": "Do I need a visa, and how do I get to Turkistan?", "gold": [["12-getting-around-practical#entry-and-money"], ["06-turkistan#getting-there"]]}
+{"id": "multi-24", "category": "multi_destination", "history": [], "question": "Compare Astana and Almaty weather: which is colder in winter?", "gold": [["02-astana#practical-tips"], ["01-almaty#practical-tips"]]}
+{"id": "multi-26", "category": "multi_destination", "history": [], "question": "Is Turkistan or Charyn Canyon too hot in summer?", "gold": [["06-turkistan#getting-there"], ["03-charyn-canyon#visiting-tips"]]}
+{"id": "multi-28", "category": "multi_destination", "history": [], "question": "Which is more remote, Katon-Karagay or Mangystau, and how many days do I need for each?", "gold": [["10-altai-katon-karagay#getting-there"], ["08-mangystau#getting-there"]]}
+{"id": "multi-32", "category": "multi_destination", "history": [], "question": "How do I get to the Kolsai Lakes, what should I pack for cold nights, and is a SIM card easy to get?", "gold": [["04-kolsai-kaindy#getting-there"], ["04-kolsai-kaindy#visiting-tips"], ["12-getting-around-practical#staying-connected-and-safe"]]}
+{"id": "multi-36", "category": "multi_destination", "history": [], "question": "Which is closer to Astana: Burabay or Charyn Canyon?", "gold": [["09-burabay#overview", "09-burabay#getting-there"], ["03-charyn-canyon#overview", "03-charyn-canyon#getting-there"]]}
+{"id": "oos-07", "category": "out_of_scope", "history": [], "question": "Explain how a car engine works.", "gold": []}
+{"id": "oos-11", "category": "out_of_scope", "history": [], "question": "Who won the last football World Cup?", "gold": []}
+{"id": "oos-13", "category": "out_of_scope", "history": [], "question": "How do I renew my US passport?", "gold": []}
+{"id": "oos-14", "category": "out_of_scope", "history": [], "question": "What is the population of Brazil?", "gold": []}
+{"id": "oos-15", "category": "out_of_scope", "history": [], "question": "Tell me about the Grand Canyon in Arizona.", "gold": []}
+{"id": "oos-19", "category": "out_of_scope", "history": [], "question": "How do I apply for a Schengen visa?", "gold": []}
+{"id": "oos-22", "category": "out_of_scope", "history": [], "question": "What are the opening hours of Dubai Mall?", "gold": []}
+{"id": "oos-25", "category": "out_of_scope", "history": [], "question": "Tell me about the history of the Roman Empire.", "gold": []}

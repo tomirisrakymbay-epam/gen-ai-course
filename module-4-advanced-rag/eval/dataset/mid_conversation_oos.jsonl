@@ -1,0 +1,12 @@
+{"id": "midoos-01", "category": "out_of_scope", "history": ["Tell me about the Kolsai Lakes."], "question": "Best hotels in Paris?", "gold": []}
+{"id": "midoos-02", "category": "out_of_scope", "history": ["How do I get to Charyn Canyon?"], "question": "And how do I get to the Grand Canyon in Arizona?", "gold": []}
+{"id": "midoos-03", "category": "out_of_scope", "history": ["What is beshbarmak?"], "question": "Can you recommend a sushi place in Tokyo?", "gold": []}
+{"id": "midoos-04", "category": "out_of_scope", "history": ["Tell me about Shymbulak."], "question": "What are the ski resorts in the Swiss Alps?", "gold": []}
+{"id": "midoos-05", "category": "out_of_scope", "history": ["Do I need a visa for Kazakhstan?"], "question": "What about a visa for Uzbekistan?", "gold": []}
+{"id": "midoos-06", "category": "out_of_scope", "history": ["Tell me about Astana."], "question": "What's the capital of Australia?", "gold": []}
+{"id": "midoos-07", "category": "out_of_scope", "history": ["Tell me about Burabay."], "question": "Write a Python function to sort a list.", "gold": []}
+{"id": "midoos-08", "category": "out_of_scope", "history": ["What should I see in Almaty?"], "question": "How do I reset my iPhone?", "gold": []}
+{"id": "midoos-09", "category": "out_of_scope", "history": ["Tell me about Mangystau."], "question": "Recommend a scuba diving spot in Egypt.", "gold": []}
+{"id": "midoos-10", "category": "out_of_scope", "history": ["I'm planning a trip to Turkistan."], "question": "What vaccines do I need for Kenya?", "gold": []}
+{"id": "midoos-11", "category": "out_of_scope", "history": ["Tell me about Big Almaty Lake."], "question": "Who won the last football World Cup?", "gold": []}
+{"id": "midoos-12", "category": "out_of_scope", "history": ["Tell me about Charyn Canyon.", "How do I get there?"], "question": "Is the Eiffel Tower worth visiting?", "gold": []}
